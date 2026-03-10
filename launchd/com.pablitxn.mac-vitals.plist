@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.pablitxn.mac-vitals</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/Users/pablitxn/repos/mac-vitals/.venv/bin/mac-vitals</string>
+      <string>run</string>
+    </array>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>MAC_VITALS_EXPORTER</key>
+      <string>otlp-http</string>
+      <key>MAC_VITALS_INTERVAL_SECONDS</key>
+      <string>60</string>
+      <key>MAC_VITALS_OTLP_ENDPOINT</key>
+      <string>https://otel.orchid-labs.xyz/v1/metrics</string>
+      <key>MAC_VITALS_SERVICE_NAME</key>
+      <string>mac-vitals</string>
+      <key>MAC_VITALS_DEPLOYMENT_ENVIRONMENT</key>
+      <string>local-mac</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/pablitxn/Library/Logs/mac-vitals.stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/pablitxn/Library/Logs/mac-vitals.stderr.log</string>
+  </dict>
+</plist>
+
